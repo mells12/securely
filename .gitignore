@@ -1,0 +1,57 @@
+# =======================
+# Environment & Secrets
+# =======================
+.env
+*.env
+.env.*
+
+# =======================
+# PHP Dependencies
+# =======================
+/vendor/
+
+# =======================
+# Uploaded Files (user content)
+# =======================
+/uploads/*.jpg
+/uploads/*.jpeg
+/uploads/*.png
+/uploads/*.gif
+/uploads/*.mp3
+/uploads/*.wav
+/uploads/*.ogg
+/uploads/profile_pictures/*.jpg
+/uploads/profile_pictures/*.jpeg
+/uploads/profile_pictures/*.png
+
+# Keep the folders but not the files
+!uploads/.gitkeep
+!uploads/profile_pictures/.gitkeep
+
+# =======================
+# System / IDE Files
+# =======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =======================
+# Logs & Temp Files
+# =======================
+*.log
+/tmp/
+/temp/
+
+# =======================
+# PHP Config overrides
+# =======================
+php.ini
+
+# =======================
+# Test / Debug Files
+# =======================
+test.php
+h.php
